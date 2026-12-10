@@ -1,7 +1,8 @@
 
 import cors from 'cors';
 import express from 'express';
-import helmet from 'helmet';
+import helmetModule from 'helmet';
+const helmet = helmetModule as unknown as (options: { contentSecurityPolicy: false }) => express.RequestHandler;
 import { env } from './config/env.js';
 import { seedOperationBlueHorizon } from './db/seed.js';
 import { apiRateLimiter } from './middleware/auth.js';
