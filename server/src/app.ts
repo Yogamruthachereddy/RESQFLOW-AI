@@ -1,6 +1,7 @@
 import cors from 'cors';
 import express from 'express';
-import helmet from 'helmet';
+import * as helmetModule from 'helmet';
+const helmet = helmetModule.default;
 import { env } from './config/env.js';
 import { seedOperationBlueHorizon } from './db/seed.js';
 import { apiRateLimiter } from './middleware/auth.js';
