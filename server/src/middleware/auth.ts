@@ -1,5 +1,5 @@
 import type { NextFunction, Request, Response } from 'express';
-import rateLimit from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
 import jwt, { type SignOptions } from 'jsonwebtoken';
 import { env } from '../config/env.js';
 import { getDb } from '../db/database.js';
@@ -53,13 +53,13 @@ export function verifyAuthToken(token: string): AuthUser | null {
       `)
       .get(decoded.sessionId, decoded.id) as
       | {
-          id: string;
-          role: UserRole;
-          is_demo: number;
-          expires_at: string;
-          revoked_at: string | null;
-          is_active: number;
-        }
+        id: string;
+        role: UserRole;
+        is_demo: number;
+        expires_at: string;
+        revoked_at: string | null;
+        is_active: number;
+      }
       | undefined;
 
     if (!sess || sess.revoked_at || sess.is_active !== 1) {
