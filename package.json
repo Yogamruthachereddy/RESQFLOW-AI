@@ -1,0 +1,18 @@
+{
+  "name": "resqflow-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RESQFLOW AI - Autonomous Multi-Agent Disaster Response and Intelligent Supply Chain Platform",
+  "scripts": {
+    "dev": "pnpm --parallel --filter resqflow-server --filter resqflow-client dev",
+    "dev:server": "pnpm --filter resqflow-server dev",
+    "dev:client": "pnpm --filter resqflow-client dev",
+    "build": "pnpm --filter resqflow-server build && pnpm --filter resqflow-client build",
+    "seed": "pnpm --filter resqflow-server seed",
+    "test": "pnpm --filter resqflow-server test",
+    "start": "pnpm --filter resqflow-server start"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}

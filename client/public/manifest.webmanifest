@@ -1,0 +1,10 @@
+{
+  "name": "RESQFLOW AI Command Center",
+  "short_name": "RESQFLOW AI",
+  "description": "Autonomous Multi-Agent Disaster Response & Intelligent Supply Chain Coordination Platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080F1D",
+  "theme_color": "#080F1D",
+  "icons": []
+}

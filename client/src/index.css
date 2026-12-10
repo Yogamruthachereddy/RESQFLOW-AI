@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #080F1D;
+  --color-bg-secondary: #0D1728;
+  --color-bg-card: #111F33;
+  --color-brand-blue: #2563EB;
+  --color-brand-cyan: #22D3EE;
+  --color-brand-teal: #14B8A6;
+  --color-brand-violet: #8B5CF6;
+  --color-status-amber: #F59E0B;
+  --color-status-red: #EF4444;
+  --color-text-main: #F8FAFC;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+body {
+  background-color: #080F1D;
+  color: #F8FAFC;
+  font-family: var(--font-sans);
+}
+
+/* Custom sleek command-center scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #080F1D;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E3252;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2B4773;
+}
+
+/* Dark theme adjustments for Leaflet controls & popups */
+.leaflet-container {
+  background: #091324 !important;
+  font-family: var(--font-sans) !important;
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #111F33 !important;
+  color: #F8FAFC !important;
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55) !important;
+}
+.leaflet-control-attribution {
+  background: rgba(8, 15, 29, 0.8) !important;
+  color: #94A3B8 !important;
+  font-size: 10px !important;
+}
+.leaflet-control-attribution a {
+  color: #22D3EE !important;
+}
